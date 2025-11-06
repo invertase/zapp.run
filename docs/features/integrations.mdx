@@ -1,4 +1,13 @@
----
+-pkg update
+pkg install git wget unzip -y
+git clone https://github.com/flutter/flutter.git
+export PATH="$PATH:$HOME/flutter/bin"
+flutter doctor
+
+
+
+
+-
 title: Integrations (PRIVATE BETA)
 description: Integrate with the Zapp! Compiler, Analyzer, Remote Build & more.
 ---
